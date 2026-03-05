@@ -98,6 +98,8 @@ A typical output:
 * Clarifies what AI can and cannot do
 * Encourages shared decision-making with the patient
 
+Also see aligned resource for Agent Communications Controls: https://github.com/BrianMGreen2/Agent-Communications-Control-Sheet/blob/main/one_page_control_sheet.md
+
 ---
 
 ## **6. Coaching & Skill Development**
